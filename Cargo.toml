@@ -1,0 +1,14 @@
+[package]
+name = "ipn"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+horizon-mod-api = { path = "../../crates/horizon-mod-api" }
+log = "0.4"
+
+[package.metadata.horizon]
+sdk = "69ab572dbd1bf2f2924a424f791014e09d9d0b50"
+
+[workspace]

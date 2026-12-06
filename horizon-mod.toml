@@ -1,0 +1,15 @@
+id = "ipn"
+name = "Inventory Profiles Next"
+version = "0.2.0"
+description = "Sort your inventory and move stacks in bulk. A port of blackd's Inventory Profiles Next to the Horizon mod API."
+authors = ["Inventory Profiles Next port for Horizon"]
+license = "AGPL-3.0-only"
+credits = "Original Inventory Profiles Next by blackd; ported to Horizon."
+homepage = "https://github.com/blackd/Inventory-Profiles"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "d32d1f57785cf4702635c0002a8dbccde5c7a0b184b3c18066b1b1f542a78abfd4d4e2f24d70eac6826ec345362902c17226019ab3982a13f5c0dbfec3a8780d"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
